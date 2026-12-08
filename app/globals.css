@@ -1,0 +1,198 @@
+:root {
+  --bg: #fbfaf7;
+  --fg: #1d1d1b;
+  --muted: #6b6a66;
+  --line: #e4e1d8;
+  --card: #ffffff;
+  --accent: #b4531d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151513;
+    --fg: #ecebe6;
+    --muted: #a19f97;
+    --line: #2e2d29;
+    --card: #1d1c1a;
+    --accent: #e48a4f;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font:
+    16px/1.55 system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+a {
+  color: inherit;
+}
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 20px 60px;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 18px 20px;
+}
+.top nav a {
+  margin-left: 18px;
+  text-decoration: none;
+  color: var(--muted);
+}
+.brand {
+  font-weight: 700;
+  text-decoration: none;
+}
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+  padding: 30px 20px;
+  border-top: 1px solid var(--line);
+}
+.hero h1 {
+  font-size: 44px;
+  margin: 40px 0 6px;
+}
+.lead {
+  font-size: 21px;
+  margin: 0 0 10px;
+}
+.muted {
+  color: var(--muted);
+}
+.small {
+  font-size: 13px;
+}
+h2 {
+  margin-top: 48px;
+}
+.domain {
+  color: var(--muted);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 14px;
+}
+.card {
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px;
+  text-decoration: none;
+}
+.card:not(.static):hover {
+  border-color: var(--accent);
+}
+.card p {
+  margin: 8px 0;
+}
+.card-title {
+  font-weight: 650;
+}
+.badge {
+  font-size: 11px;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 99px;
+  padding: 1px 7px;
+  margin-left: 6px;
+}
+.ask form {
+  display: flex;
+  gap: 8px;
+}
+.ask input {
+  flex: 1;
+  padding: 11px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--fg);
+  font-size: 16px;
+}
+.ask button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 0;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ask button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.examples {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 10px 0;
+}
+.ask .chip {
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  font-weight: 400;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+.answer {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 4px 16px 10px;
+  margin-top: 12px;
+}
+.cite {
+  color: var(--accent);
+  font-size: 11px;
+  margin-left: 2px;
+}
+.sources {
+  font-size: 13px;
+  padding-left: 18px;
+}
+.error {
+  color: #c0392b;
+}
+.readme {
+  margin-top: 20px;
+}
+.readme pre {
+  overflow-x: auto;
+  background: var(--card);
+  border: 1px solid var(--line);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.readme table {
+  border-collapse: collapse;
+  display: block;
+  overflow-x: auto;
+  font-size: 14px;
+}
+.readme td,
+.readme th {
+  border: 1px solid var(--line);
+  padding: 5px 8px;
+  vertical-align: top;
+}
