@@ -3,9 +3,45 @@
   "name": "Manoj",
   "headline": "AI agent & banking engineer: safe, auditable agents for payments, lending, risk and data",
   "projects": [
-    { "repo": "db-migration-validator", "domain": "Data / cloud", "flagship": true },
-    { "repo": "db-code-converter", "domain": "Data / cloud", "flagship": true },
-    { "repo": "ledger-ops-agent", "domain": "Core banking", "flagship": true },
-    { "repo": "payment-repair-agent", "domain": "Payments", "flagship": false }
+    {
+      "repo": "db-migration-validator",
+      "domain": "Data / cloud",
+      "flagship": true
+    },
+    {
+      "repo": "db-code-converter",
+      "domain": "Data / cloud",
+      "flagship": true
+    },
+    {
+      "repo": "ledger-ops-agent",
+      "domain": "Core banking",
+      "flagship": true
+    },
+    {
+      "repo": "payment-repair-agent",
+      "domain": "Payments",
+      "flagship": false
+    },
+    {
+      "repo": "banking-assistant-agent",
+      "domain": "Consumer banking",
+      "flagship": true
+    },
+    {
+      "repo": "collateral-agent",
+      "domain": "Markets risk",
+      "flagship": false
+    },
+    {
+      "repo": "cre-portfolio-monitor-agent",
+      "domain": "Commercial real estate",
+      "flagship": false
+    },
+    {
+      "repo": "cobol-modernization-agent",
+      "domain": "Modernisation",
+      "flagship": false
+    }
   ]
 }
