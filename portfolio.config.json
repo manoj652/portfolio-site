@@ -1,0 +1,11 @@
+{
+  "owner": "manoj652",
+  "name": "Manoj",
+  "headline": "AI agent & banking engineer: safe, auditable agents for payments, lending, risk and data",
+  "projects": [
+    { "repo": "db-migration-validator", "domain": "Data / cloud", "flagship": true },
+    { "repo": "db-code-converter", "domain": "Data / cloud", "flagship": true },
+    { "repo": "ledger-ops-agent", "domain": "Core banking", "flagship": true },
+    { "repo": "payment-repair-agent", "domain": "Payments", "flagship": false }
+  ]
+}

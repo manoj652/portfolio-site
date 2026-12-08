@@ -1,0 +1,6 @@
+node_modules
+.next
+.data
+reports
+content/projects.json
+package-lock.json
