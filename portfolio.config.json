@@ -42,6 +42,31 @@
       "repo": "cobol-modernization-agent",
       "domain": "Modernisation",
       "flagship": false
+    },
+    {
+      "repo": "financial-spreading-agent",
+      "domain": "Commercial lending",
+      "flagship": true
+    },
+    {
+      "repo": "treasury-forecast-agent",
+      "domain": "Treasury",
+      "flagship": false
+    },
+    {
+      "repo": "fx-quote-agent",
+      "domain": "Markets",
+      "flagship": false
+    },
+    {
+      "repo": "multi-agent-bank",
+      "domain": "Architecture",
+      "flagship": false
+    },
+    {
+      "repo": "spend-insights-agent",
+      "domain": "Consumer banking",
+      "flagship": false
     }
   ]
 }
