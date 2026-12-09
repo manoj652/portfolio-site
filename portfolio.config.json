@@ -67,6 +67,66 @@
       "repo": "spend-insights-agent",
       "domain": "Consumer banking",
       "flagship": false
+    },
+    {
+      "repo": "stress-scenario-agent",
+      "domain": "Risk",
+      "flagship": false
+    },
+    {
+      "repo": "cloud-compliance-agent",
+      "domain": "Cloud",
+      "flagship": true
+    },
+    {
+      "repo": "dispute-resolution-agent",
+      "domain": "Cards",
+      "flagship": false
+    },
+    {
+      "repo": "robo-advisor-agent",
+      "domain": "Wealth",
+      "flagship": false
+    },
+    {
+      "repo": "api-security-agent",
+      "domain": "Security",
+      "flagship": false
+    },
+    {
+      "repo": "data-quality-agent",
+      "domain": "Data",
+      "flagship": false
+    },
+    {
+      "repo": "liquidity-agent",
+      "domain": "Payments / treasury",
+      "flagship": false
+    },
+    {
+      "repo": "cmbs-surveillance-agent",
+      "domain": "Commercial real estate",
+      "flagship": false
+    },
+    {
+      "repo": "capital-planning-agent",
+      "domain": "Regulatory",
+      "flagship": true
+    },
+    {
+      "repo": "rates-desk-copilot",
+      "domain": "Markets",
+      "flagship": false
+    },
+    {
+      "repo": "eod-batch-agent",
+      "domain": "Core banking",
+      "flagship": false
+    },
+    {
+      "repo": "kyc-onboarding-agent",
+      "domain": "Compliance",
+      "flagship": true
     }
   ]
 }
