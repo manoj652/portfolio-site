@@ -24,6 +24,41 @@
       "flagship": false
     },
     {
+      "repo": "loan-servicing-agent",
+      "domain": "Lending",
+      "flagship": false
+    },
+    {
+      "repo": "cre-underwriting-copilot",
+      "domain": "Commercial real estate",
+      "flagship": true
+    },
+    {
+      "repo": "sanctions-triage-agent",
+      "domain": "Compliance",
+      "flagship": false
+    },
+    {
+      "repo": "aml-investigation-agent",
+      "domain": "Financial crime",
+      "flagship": true
+    },
+    {
+      "repo": "fraud-ops-agent",
+      "domain": "Fraud",
+      "flagship": false
+    },
+    {
+      "repo": "market-sim-agents",
+      "domain": "Markets",
+      "flagship": false
+    },
+    {
+      "repo": "derivatives-pricing-mcp",
+      "domain": "Markets",
+      "flagship": false
+    },
+    {
       "repo": "banking-assistant-agent",
       "domain": "Consumer banking",
       "flagship": true
